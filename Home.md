@@ -15,4 +15,12 @@
 
 * 返回结果
 
+    | 参数名称 | 参数类型 | 参数含义 | 备注 |
+    | ---------| ---------| ---------| ---------|  
+    |   stat_time | String  | 统计时间||
+    |   currency_id | String  | 币种ID||
+    |   symbol | String  | 币种symbol||
+    |   exchange_holding_rate | String  | 交易所持有量占比||
+
+
 
