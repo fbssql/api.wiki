@@ -3,7 +3,7 @@
 
 * 用途：获取全部币种某一天的交易所持有量占比
 
-* 请求URI  /v1/exchange_holding/{secretKey}/{statDate}
+* 请求URI  /exchange_holding/v1/{secretKey}/{statDate}
 
 * 请求参数 
 
@@ -28,7 +28,7 @@
 
 * 用途：获取全部币种某一天的新增交易数量
 
-* 请求URI  /v1/new_transaction/{secretKey}/{statDate}
+* 请求URI  /new_transaction/v1/{secretKey}/{statDate}
 
 * 请求参数 
 
@@ -52,7 +52,7 @@
 
 * 用途：获取全部币种某一天的新增地址数量
 
-* 请求URI  /v1/new_addr/{secretKey}/{statDate}
+* 请求URI  /new_addr/v1/{secretKey}/{statDate}
 
 * 请求参数 
 
@@ -76,7 +76,7 @@
 
 * 用途：获取全部币种某一天的大额交易排行Top10
 
-* 请求URI  /v1/transaction_rank/{secretKey}/{statDate}
+* 请求URI  /transaction_rank/v1/{secretKey}/{statDate}
 
 * 请求参数 
 
@@ -102,7 +102,7 @@
 
 * 用途：获取全部币种某一天的钱包占比排行Top10
 
-* 请求URI  /v1/holding_rank/{secretKey}/{statDate}
+* 请求URI  /holding_rank/v1/{secretKey}/{statDate}
 
 * 请求参数 
 
