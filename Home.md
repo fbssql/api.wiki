@@ -102,7 +102,7 @@
 
 * 用途：获取全部币种某一天的钱包占比排行Top10
 
-* 请求URI  /v1/holding/rank/{secretKey}/{statDate}
+* 请求URI  /v1/holding_rank/{secretKey}/{statDate}
 
 * 请求参数 
 
