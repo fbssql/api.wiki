@@ -5,6 +5,8 @@
 
 * 请求URI  /apis/coin_list/v1/{secret_key}
 
+* 请求方式 GET
+
 * 请求参数 
 
     | 参数名称 | 参数类型 | 是否必须 |参数含义 | 备注 |
@@ -25,6 +27,8 @@
 * 用途：获取全部币种某一天的交易所持有量占比
 
 * 请求URI  /apis/exchange_holding/v1/{secret_key}/{date}
+
+* 请求方式 GET
 
 * 请求参数 
 
@@ -50,6 +54,8 @@
 
 * 请求URI  /apis/new_transaction/v1/{secret_key}/{date}
 
+* 请求方式 GET
+
 * 请求参数 
 
     | 参数名称 | 参数类型 | 是否必须 |参数含义 | 备注 |
@@ -73,6 +79,8 @@
 
 * 请求URI  /apis/new_addr/v1/{secret_key}/{date}
 
+* 请求方式 GET
+
 * 请求参数 
 
     | 参数名称 | 参数类型 | 是否必须 |参数含义 | 备注 |
@@ -95,6 +103,8 @@
 * 用途：获取全部币种某一天的大额交易排行Top10
 
 * 请求URI  /apis/transaction_rank/v1/{secret_key}/{currency}/{date}
+
+* 请求方式 GET
 
 * 请求参数 
 
