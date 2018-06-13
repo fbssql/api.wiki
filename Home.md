@@ -38,9 +38,9 @@
 
     | 参数名称 | 参数类型 | 参数含义 | 备注 |
     | ---------| ---------| ---------| ---------|  
-    |   date | String  | 发生日期||
+    |   date | String  | 发生日期|北京时间0点到24点的数据|
     |   currency | String  | 币种全称||
-    |   exchange_holding_rate | Number  | 每天交易所持有量占比|北京时间0点到24点的数据|
+    |   exchange_holding_rate | Number  | 每天交易所持有量占比||
 
 
 
@@ -62,9 +62,9 @@
 
     | 参数名称 | 参数类型 | 参数含义 | 备注 |
     | ---------| ---------| ---------| ---------|  
-    |   date | String  | 发生日期||
+    |   date | String  | 发生日期|北京时间0点到24点的数据|
     |   currency | String  | 币种全称||
-    |   new_transaction_count | Number  | 每天新增交易数量|北京时间0点到24点的数据|
+    |   new_transaction_count | Number  | 每天新增交易数量||
 
 
 # API4. 新增地址数量
@@ -85,12 +85,12 @@
 
     | 参数名称 | 参数类型 | 参数含义 | 备注 |
     | ---------| ---------| ---------| ---------|  
-    |   date | String  | 发生日期||
+    |   date | String  | 发生日期|北京时间0点到24点的数据|
     |   currency | String  | 币种全称||
-    |   new_addr_count | Number  | 每天新增交易数量| 北京时间0点到24点的数据|
+    |   new_addr_count | Number  | 每天新增交易数量| |
 
 
-# API5. 大额交易排行Top10
+# API5. 交易排行Top10
 
 * 用途：获取全部币种某一天的大额交易排行Top10
 
@@ -109,11 +109,11 @@
 
     | 参数名称 | 参数类型 | 参数含义 | 备注 |
     | ---------| ---------| ---------| ---------|  
-    |   date | String  | 发生日期||
+    |   date | String  | 发生日期|北京时间0点到24点的数据|
     |   currency | String  | 币种全称||
-    |   from_addr | String  | 每天大额交易转出地址|每天是指北京时间0点到24点的数据|
-    |   to_addr | String  | 每天大额交易转入地址|北京时间0点到24点的数据|
-    |   token_transfer | Number  | 每天大额交易转账数量|北京时间0点到24点的数据|
+    |   from_addr | String  | 交易转出地址||
+    |   to_addr | String  | 交易转入地址||
+    |   token_transfer | Number  | 大额交易转账数量||
 
 
 
