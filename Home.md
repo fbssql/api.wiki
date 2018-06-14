@@ -126,6 +126,15 @@
     |   token_transfer | Number  | 大额交易转账数量||
 
 
+# 错误码说明
+
+  API请求调用方输入的参数错误http response status统一返回400
+
+  API服务端错误http response status统一返回500.
+
+  
+
+
 
 
 
