@@ -98,9 +98,9 @@
     |   new_addr_count | Number  | 每天新增交易数量| |
 
 
-# API5. 交易排行Top10
+# API5. 交易监控Top20
 
-* 用途：获取全部币种某一天的大额交易排行Top10
+* 用途：获取全部币种某一天的交易监控Top20
 
 * 请求URI  /apis/transaction_rank/v1/{secret_key}/{currency}/{date}
 
