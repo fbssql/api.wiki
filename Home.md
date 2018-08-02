@@ -21,6 +21,7 @@
     |   currency | String  | 币种全称|调用api时，使用该值做为查询参数|
     |   symbol | String  | 币种简称||
 
+[comment]:
 
 # API2. 交易所持有量占比
 
